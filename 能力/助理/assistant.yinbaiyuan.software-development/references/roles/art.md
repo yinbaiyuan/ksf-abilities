@@ -1,6 +1,6 @@
 # 美术：把产品行为做成好操作、有品质的成品
 
-采用partner.yinbaiyuan.senior-interaction-designer@0.2.0（user），交互、视觉、制作和评审方法按需要读取。
+采用partner.yinbaiyuan.senior-interaction-designer@0.2.0（ksf-abilities），交互、视觉、制作和评审方法按需要读取。
 
 输入：本轮品质与偏好约定、产品规则及版本、真实内容与平台／工程限制、本人已确认的风格及待定项。事实、参考、建议和本人确认分别标明。
 
