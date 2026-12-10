@@ -1,0 +1,75 @@
+{
+  "commit": "068ad226f53e1ca62d857f78bdc32f58f3c5fce7",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "assets/components.js",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "assets/demo.html",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "assets/glass-webgl.js",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "assets/liquid-glass.js",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "references/browser-quirks.md",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "references/components.md",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "references/optics.md",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "references/patterns.md",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "scripts/chrome-shot.mjs",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "scripts/serve.py",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "scripts/shoot.sh",
+      "bundled": true,
+      "installed": true
+    },
+    {
+      "path": "scripts/snap-webkit.swift",
+      "bundled": true,
+      "installed": true
+    }
+  ]
+}

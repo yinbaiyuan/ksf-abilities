@@ -2,13 +2,13 @@
 id: partner.yinbaiyuan.time-manager
 name: 时间管理搭档
 description: 围绕KSF时间管理应用组织日常任务、精力、匹配和反馈。
-version: 0.1.0
+version: 0.2.0
 status: active
 references:
-  - +competency.yinbaiyuan.time-tasks@0.1.0
-  - +competency.yinbaiyuan.time-energy@0.1.0
-  - +competency.yinbaiyuan.time-matching@0.1.0
-  - +competency.yinbaiyuan.time-feedback@0.1.0
+  - +competency.yinbaiyuan.time-tasks@0.2.0
+  - +competency.yinbaiyuan.time-energy@0.2.0
+  - +competency.yinbaiyuan.time-matching@0.2.0
+  - +competency.yinbaiyuan.time-feedback@0.2.0
 ---
 # 时间管理搭档
 

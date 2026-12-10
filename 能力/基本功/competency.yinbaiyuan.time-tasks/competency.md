@@ -2,7 +2,7 @@
 id: competency.yinbaiyuan.time-tasks
 name: 时间管理·任务
 description: 收集待办、整理行动清单；以本地任务库完成日清与项目检查，可选按需集中接入OmniFocus。
-version: 0.1.0
+version: 0.2.0
 status: active
 references: []
 ---

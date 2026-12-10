@@ -1,9 +1,9 @@
 {
-  "origin": "upstream-reference",
+  "origin": "local-installed-package",
   "spec_repo": "google-labs-code/design.md",
   "spec_commit": "ea4a3240d4c0d06778b9e39efeb553851be27c17",
   "cli": "0.3.0",
-  "license": "Apache-2.0 (upstream specification only)",
+  "license": "Bundled upstream spec Apache-2.0; local wrapper retained as installed",
   "schema_version": 1,
   "captured_at": "2026-10-25T03:20:31.002328+00:00",
   "policy": "Optional support; original upstream files unchanged; adaptation in SUPPORT.md",
@@ -14,8 +14,18 @@
       "executable": false
     },
     "SUPPORT.md": {
-      "sha256": "6f64bbf2000cdb8d44d4ef822b663f454e76b60c1e0666b93bf4ee7476f160b0",
-      "bytes": 445,
+      "sha256": "f7bc3e8a81fbe75222b76e1e8419fef8f8b45e9c3b68af6a660067fd4629cdf5",
+      "bytes": 1745,
+      "executable": false
+    },
+    "upstream/SKILL.md": {
+      "sha256": "ecfc5fcd58dcac72f033b13f5dd2cf4fc5131bdc233c355cd8a16fd2d8537694",
+      "bytes": 3483,
+      "executable": false
+    },
+    "upstream/agents/openai.yaml": {
+      "sha256": "069a84b4266d7a9fd051c3502f6088c802316d1ba3f5eb440a4ca30c32888ab5",
+      "bytes": 259,
       "executable": false
     },
     "upstream/references/example.md": {

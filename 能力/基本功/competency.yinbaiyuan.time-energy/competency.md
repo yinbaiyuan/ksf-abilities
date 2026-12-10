@@ -2,7 +2,7 @@
 id: competency.yinbaiyuan.time-energy
 name: 时间管理·精力
 description: 安排时间节奏、调节精力状态。用于开工看容量、请假／占用变化及本人报告疲劳；读取实例规则和真实来源，交付可用窗口、状态变化与未知，调用应用保存规则和状态。
-version: 0.1.0
+version: 0.2.0
 status: active
 references: []
 ---

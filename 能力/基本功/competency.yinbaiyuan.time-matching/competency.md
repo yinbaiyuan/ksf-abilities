@@ -2,11 +2,11 @@
 id: competency.yinbaiyuan.time-matching
 name: 时间管理·匹配
 description: 选择任务、分配时间精力；复用个人规则与经验核算容量，本地保存即成立，外部同步另报告。
-version: 0.1.0
+version: 0.2.0
 status: active
 references:
-  - competency.yinbaiyuan.time-energy@0.1.0
-  - competency.yinbaiyuan.time-tasks@0.1.0
+  - competency.yinbaiyuan.time-energy@0.2.0
+  - competency.yinbaiyuan.time-tasks@0.2.0
 ---
 # 时间管理·匹配
 

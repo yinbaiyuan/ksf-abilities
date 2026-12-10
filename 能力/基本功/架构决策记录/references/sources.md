@@ -8,10 +8,10 @@
 
 | 原始文件 | 固定版本 | 本地采用方式 |
 | --- | --- | --- |
-| [affaan-m/ECC / skills/architecture-decision-records/SKILL.md](https://github.com/affaan-m/ECC/blob/76aaa77df6adc5b889e689007bf99b9a4f74af34/skills/architecture-decision-records/SKILL.md) | `76aaa77df6ad` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [wshobson/agents / plugins/documentation-generation/skills/architecture-decision-records/SKILL.md](https://github.com/wshobson/agents/blob/044b4b21f083948e69ec878a7b07c8d0951a6ffa/plugins/documentation-generation/skills/architecture-decision-records/SKILL.md) | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [wshobson/agents / plugins/documentation-generation/skills/architecture-decision-records/references/decision-templates.md](https://github.com/wshobson/agents/blob/044b4b21f083948e69ec878a7b07c8d0951a6ffa/plugins/documentation-generation/skills/architecture-decision-records/references/decision-templates.md) | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [obra/superpowers / skills/writing-plans/SKILL.md](https://github.com/obra/superpowers/blob/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/writing-plans/SKILL.md) | `bb92a7774141` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| affaan-m/ECC / skills/architecture-decision-records/SKILL.md | `76aaa77df6ad` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| wshobson/agents / plugins/documentation-generation/skills/architecture-decision-records/SKILL.md | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| wshobson/agents / plugins/documentation-generation/skills/architecture-decision-records/references/decision-templates.md | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| obra/superpowers / skills/writing-plans/SKILL.md | `bb92a7774141` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
 
 原始文件 SHA256 见 [来源清单](sources.json)。
 

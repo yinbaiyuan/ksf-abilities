@@ -1,12 +1,12 @@
 ---
 id: competency.yinbaiyuan.liquid-glass
-name: 液态玻璃设计与实现
+name: 液态玻璃
 description: 基于 liquidglass.dev 原始 Skill 和固定 MIT 实现，为 Web 界面选择背景副本、控件副本或背板路径，实现可见折射、边缘高光与弹簧反馈；先建立原始组件基准，再按真实内容、浏览器与可读性验证，避免用渐变和厚边冒充玻璃。
-version: 0.1.3
+version: 0.2.0
 status: active
 references: []
 ---
-# 液态玻璃设计与实现
+# 液态玻璃
 
 ## 独立结果与边界
 
@@ -37,3 +37,4 @@ references: []
 
 以下为方法说明用模拟案例。正例：照片背景上的阅读目录采用C，直接沿用面板Surface，文字独立tint，按下按钮通过几何与弹簧改变透镜；用同图对照验证边缘折射。反例：纯色面上叠三圈白边、渐变和凹凸阴影，只有按钮外观变亮却称液态玻璃；应回到实际像素与原始组件。边界例：固定导航下是任意滚动正文，且宿主只能验证Chromium；采用D并交代其他引擎回退，不能承诺Safari已通过。
 
+首版在当前KSF PC工作台实际试用；具体参数、截图、检查和限制留在工程的 .impeccable/review/skill-glass/，结构与边界记录见本目录validation.md。没有跨任务持久设置或运行状态需求，不创建默认user-data。当前active只表示可发现和采用，不代表用户已认可视觉或跨浏览器效果。

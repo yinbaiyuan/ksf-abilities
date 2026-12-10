@@ -2,12 +2,12 @@
 id: competency.yinbaiyuan.time-feedback
 name: 时间管理·反馈
 description: 复盘效果、改进运行。用于收工复盘、补充实际推进和安排变化；读取真实完成、核对相关未勾选情况，将后续行动交匹配、经验作为有来源候选，原因未知不推断。
-version: 0.1.0
+version: 0.2.0
 status: active
 references:
-  - competency.yinbaiyuan.time-energy@0.1.0
-  - competency.yinbaiyuan.time-tasks@0.1.0
-  - competency.yinbaiyuan.time-matching@0.1.0
+  - competency.yinbaiyuan.time-energy@0.2.0
+  - competency.yinbaiyuan.time-tasks@0.2.0
+  - competency.yinbaiyuan.time-matching@0.2.0
 ---
 # 时间管理·反馈
 
