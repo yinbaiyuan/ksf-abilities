@@ -1,6 +1,6 @@
 # 产品：把诉求变成可交接的行为
 
-采用partner.yinbaiyuan.product-partner@0.2.0（user），方法沿搭档本身取得。
+采用partner.yinbaiyuan.product-partner@0.2.0（ksf-abilities），方法沿搭档本身取得。
 
 输入：当前工作约定、原始诉求／依据、已有产品行为与限制、已定选择及未决。已有需求充分就直接定义；只有解法却不清楚任务时先洞察。
 

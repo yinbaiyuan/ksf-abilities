@@ -2,7 +2,7 @@
 id: assistant.yinbaiyuan.software-development
 name: 软件开发助理
 description: 结合本人的偏好、项目选择和本轮目标，组织产品、技术、美术、项目四个搭档完成软件交付；明确具体产出与接收标准，主动检查功能、工程、体验和审美要求，组织局部返工并返回实际成果。
-version: 0.2.1
+version: 0.2.2
 status: active
 references:
   - partner.yinbaiyuan.product-partner@0.2.0
