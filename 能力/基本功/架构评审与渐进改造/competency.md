@@ -1,13 +1,15 @@
 ---
 id: competency.yinbaiyuan.architecture-review
-name: 架构评审与渐进改造
+name: 架构评审
 description: 沿实际调用和数据链路评审架构及变更，以代码证据说明问题、影响和验证方式，形成兼容、可分步交付的改造建议；复用设计标准，不为风格差异或假设增长发起重写。
 status: active
-version: 0.1.3
+version: 0.2.0
 references:
-  - competency.yinbaiyuan.architecture-design@0.1.3
+  - competency.yinbaiyuan.architecture-design@0.2.0
+  - ./references/review-guide.md
+  - ./templates/review.md
 ---
-# 架构评审与渐进改造
+# 架构评审
 
 ## 独立结果与边界
 
@@ -19,7 +21,7 @@ references:
 
 需要范围、目标、实际设计/代码和相关约束。已有工程先追踪与本题相关的入口和链路；只有设计稿时明确是设计评审。缺关键代码/部署/运行证据时保持受影响项未知，先完成独立部分。
 
-必须通过当前 KSF 的对象 CLI 读取 `competency.yinbaiyuan.architecture-design@0.1.3` 并核对 errors，再从返回的实际目录读取 `references/boundary-standards.md`；需要模式细节时读取同目录 `references/patterns.md`。这里不重复维护该标准，也不写死系统/用户覆盖后的旧路径。依赖不可用时说明哪些判断受阻，仍可列已核实事实，不能宣称完成全项架构验收。
+必须通过当前 KSF 的对象 CLI 读取 `competency.yinbaiyuan.architecture-design@0.2.0` 并核对 errors，再从返回的实际目录读取 `references/boundary-standards.md`；需要模式细节时读取同目录 `references/patterns.md`。这里不重复维护该标准，也不写死系统/用户覆盖后的旧路径。依赖不可用时说明哪些判断受阻，仍可列已核实事实，不能宣称完成全项架构验收。
 
 ## 方法
 
@@ -33,7 +35,9 @@ references:
 
 ### 3. 用共用标准找差距
 
-按设计基本功的 S1—S8 选用相关检查，结合 [评审参考](references/review-guide.md) 组织证据。先判断某条标准对本工程是否成立，再说明差距。
+按设计基本功的 S1—S10 选用相关检查，结合 [评审参考](references/review-guide.md) 组织证据。先判断某条标准对本工程是否成立，再说明差距。
+
+对ER核对层级、键、关系基数／可选性、唯一约束及历史规则；对组件核对箭头语义、源码依赖与实际装配；对技术活动核对事务、重试和失败。沿同一产品定义核对文字、图源与真实工程，未渲染和未读代码分别注明。
 
 每个候选问题尝试寻找反证：是否有调用方约束、已有适配层、补偿逻辑、测试或已接受权衡？问题不能回到具体证据时，不写成确定缺陷。
 
@@ -71,4 +75,4 @@ references:
 
 使用宿主实际可用的读文件、搜索和项目检查；不假设已安装依赖图或性能分析工具。新增代码验证以工程规则和风险为准。本地参考可离线使用，外部技术能力未核实时保留条件。
 
-本版适配自 [固定来源](references/sources.md)。独立运行、长期效果与完整模式覆盖尚需真实任务验证，不由 active 状态或一次走查证明。
+方法在本包内给出，来源归属保留在包内档案。独立运行、长期效果与完整模式覆盖尚需真实任务验证，不由 active 状态或一次走查证明。

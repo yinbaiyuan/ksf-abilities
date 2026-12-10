@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google DESIGN.md"
+  short_description: "为网站与应用创建、校验并执行项目级 DESIGN.md 视觉规范"
+  default_prompt: "使用 $design-md 为当前项目创建或更新 DESIGN.md，并验证其符合官方规范。"

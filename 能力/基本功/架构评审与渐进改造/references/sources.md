@@ -8,9 +8,9 @@
 
 | 原始文件 | 固定版本 | 本地采用方式 |
 | --- | --- | --- |
-| [affaan-m/ECC / skills/hexagonal-architecture/SKILL.md](https://github.com/affaan-m/ECC/blob/76aaa77df6adc5b889e689007bf99b9a4f74af34/skills/hexagonal-architecture/SKILL.md) | `76aaa77df6ad` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [wshobson/agents / plugins/comprehensive-review/agents/architect-review.md](https://github.com/wshobson/agents/blob/044b4b21f083948e69ec878a7b07c8d0951a6ffa/plugins/comprehensive-review/agents/architect-review.md) | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [github/awesome-copilot / agents/se-system-architecture-reviewer.agent.md](https://github.com/github/awesome-copilot/blob/cb64ad12e32737ae764becd6885462e9b4c7cb00/agents/se-system-architecture-reviewer.agent.md) | `cb64ad12e327` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| affaan-m/ECC / skills/hexagonal-architecture/SKILL.md | `76aaa77df6ad` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| wshobson/agents / plugins/comprehensive-review/agents/architect-review.md | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| github/awesome-copilot / agents/se-system-architecture-reviewer.agent.md | `cb64ad12e327` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
 
 原始文件 SHA256 见 [来源清单](sources.json)。
 

@@ -1,7 +1,7 @@
 import {readFileSync,readdirSync,lstatSync,mkdirSync,existsSync,renameSync,rmSync} from 'node:fs';import {join,resolve} from 'node:path';import {randomUUID} from 'node:crypto';import {execFileSync} from 'node:child_process';import YAML from 'yaml';
 if(process.argv.includes('--initial'))throw Error('--initial cannot overwrite frozen releases; increment the object version.');
 const at=process.argv.indexOf('--ksf-root'),ksf=at>=0?process.argv[at+1]:process.env.KSF_ROOT;if(!ksf)throw Error('Use snapshot.mjs --ksf-root <development KSF> to invoke the public ability-store pack interface.');const root=process.cwd(),definitions=[];
-function walk(path){for(const name of readdirSync(path).sort()){const p=join(path,name),stat=lstatSync(p);if(stat.isSymbolicLink())throw Error('Symlinks not supported');if(stat.isDirectory())walk(p);else if(['partner.md','competency.md','cooperation.md','datapackage.md'].includes(name))definitions.push(p);}}walk('能力');
+function walk(path){for(const name of readdirSync(path).sort()){const p=join(path,name),stat=lstatSync(p);if(stat.isSymbolicLink())throw Error('Symlinks not supported');if(stat.isDirectory())walk(p);else if(['assistant.md','partner.md','competency.md','cooperation.md','datapackage.md'].includes(name))definitions.push(p);}}walk('能力');
 const declaration=YAML.parse(readFileSync('ksf-source.yaml','utf8')),entries=declaration.distribution?.entries;
 const selected=definitions.filter(definition=>!entries||entries.includes(YAML.parse(readFileSync(definition,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]).id));
 if(entries&&(!Array.isArray(entries)||!entries.length||new Set(entries).size!==entries.length||selected.length!==entries.length))throw Error('Invalid or missing distribution entries');

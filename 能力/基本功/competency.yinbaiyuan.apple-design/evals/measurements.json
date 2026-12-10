@@ -1,0 +1,20 @@
+{
+  "method": "WCAG relative sRGB luminance, (Lmax+0.05)/(Lmin+0.05); threshold uses full precision",
+  "results": {
+    "#999999": {
+      "background": "#ffffff",
+      "ratio": 2.849027755287037,
+      "normalTextAA": false
+    },
+    "#888888": {
+      "background": "#ffffff",
+      "ratio": 3.5448862152994005,
+      "normalTextAA": false
+    },
+    "#595959": {
+      "background": "#ffffff",
+      "ratio": 7.004729208035935,
+      "normalTextAA": true
+    }
+  }
+}

@@ -8,11 +8,11 @@
 
 | 原始文件 | 固定版本 | 本地采用方式 |
 | --- | --- | --- |
-| [affaan-m/ECC / skills/api-design/SKILL.md](https://github.com/affaan-m/ECC/blob/76aaa77df6adc5b889e689007bf99b9a4f74af34/skills/api-design/SKILL.md) | `76aaa77df6ad` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [affaan-m/ECC / skills/hexagonal-architecture/SKILL.md](https://github.com/affaan-m/ECC/blob/76aaa77df6adc5b889e689007bf99b9a4f74af34/skills/hexagonal-architecture/SKILL.md) | `76aaa77df6ad` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [wshobson/agents / plugins/backend-development/skills/architecture-patterns/SKILL.md](https://github.com/wshobson/agents/blob/044b4b21f083948e69ec878a7b07c8d0951a6ffa/plugins/backend-development/skills/architecture-patterns/SKILL.md) | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [wshobson/agents / plugins/backend-development/skills/architecture-patterns/references/advanced-patterns.md](https://github.com/wshobson/agents/blob/044b4b21f083948e69ec878a7b07c8d0951a6ffa/plugins/backend-development/skills/architecture-patterns/references/advanced-patterns.md) | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
-| [wshobson/agents / plugins/backend-development/skills/architecture-patterns/references/details.md](https://github.com/wshobson/agents/blob/044b4b21f083948e69ec878a7b07c8d0951a6ffa/plugins/backend-development/skills/architecture-patterns/references/details.md) | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| affaan-m/ECC / skills/api-design/SKILL.md | `76aaa77df6ad` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| affaan-m/ECC / skills/hexagonal-architecture/SKILL.md | `76aaa77df6ad` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| wshobson/agents / plugins/backend-development/skills/architecture-patterns/SKILL.md | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| wshobson/agents / plugins/backend-development/skills/architecture-patterns/references/advanced-patterns.md | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
+| wshobson/agents / plugins/backend-development/skills/architecture-patterns/references/details.md | `044b4b21f083` | 专业方法归纳与适配；非原始 Skill 的直接运行入口 |
 
 原始文件 SHA256 见 [来源清单](sources.json)。
 
