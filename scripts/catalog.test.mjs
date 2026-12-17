@@ -15,8 +15,8 @@ test('partner-only distribution keeps frozen member archives and historical shar
 import {checkAbilityReferences} from './ability-reference-check.mjs';
 import {verifyPublisher} from './publisher-policy.mjs';
 test('assistant publication accepts its author and reserves the exact diagram transfer',()=>{
- assert.equal(verifyPublisher(['assistant.yinbaiyuan.software-development','competency.ksf.diagram-expression'],'yinbaiyuan').verified,true);
- assert.throws(()=>verifyPublisher(['assistant.yinbaiyuan.software-development'],'someone-else'),{code:'PUBLISHER_NAMESPACE'});
+ assert.equal(verifyPublisher(['assistant.yinbaiyuan.example','competency.ksf.diagram-expression'],'yinbaiyuan').verified,true);
+ assert.throws(()=>verifyPublisher(['assistant.yinbaiyuan.example'],'someone-else'),{code:'PUBLISHER_NAMESPACE'});
  assert.throws(()=>verifyPublisher(['competency.ksf.diagram-expression'],'someone-else'),{code:'PUBLISHER_NAMESPACE'});
  assert.throws(()=>verifyPublisher(['competency.ksf.system-release'],'yinbaiyuan'),{code:'PUBLISHER_NAMESPACE'});
 });
@@ -28,16 +28,24 @@ test('current executable references must match bundled method versions',()=>{
  const a='partner.author.coach',m='competency.author.method';const make=version=>({protocol:'ksf-ability-package-v1',objects:[{id:a,relative:'a'},{id:m,relative:'m',version:'0.1.3'}],files:[{path:'a/partner.md',content:Buffer.from('Read `'+m+'@'+version+'` before work.').toString('base64')},{path:'m/competency.md',content:Buffer.from('# Method').toString('base64')}]});assert.throws(()=>checkAbilityReferences(make('0.1.1')),/Stale ability reference/);assert.equal(checkAbilityReferences(make('0.1.3')),2);
 });
 
-import {onlyRetiredOwners} from './snapshot-owners.mjs';
-test('a retired root does not invalidate an unchanged shared release', () => {
-  const root = 'partner.test.root', former = 'assistant.test.former';
-  const packet = (owners, version='0.1.0') => gzipSync(JSON.stringify({
-    protocol: 'ksf-ability-package-v1', roots: [root],
-    objects: [{id:root, version, distribution:{owners}}]
-  }));
-  const before = packet([former,root]);
-  assert.equal(onlyRetiredOwners(before,packet([root]),[root]),true);
-  assert.equal(onlyRetiredOwners(before,packet([root]),[former,root]),false);
-  assert.equal(onlyRetiredOwners(before,packet([root],'0.1.1'),[root]),false);
-  assert.equal(onlyRetiredOwners(before,packet([]),[root]),false);
+import YAML from 'yaml';
+import {gunzipSync} from 'node:zlib';
+test('four partner entries share the diagram method and depend on Core for comparison', () => {
+  const {distribution:{entries}} = YAML.parse(readFileSync('ksf-source.yaml','utf8'));
+  const versions = {'time-manager':'0.2.0','senior-interaction-designer':'0.2.1','system-architect':'0.2.1','product-partner':'0.3.0'};
+  assert.deepEqual([...entries].sort(), Object.keys(versions).map(name=>'partner.yinbaiyuan.'+name).sort());
+  for(const id of entries){
+    const name = id.split('.').at(-1);
+    const packet = JSON.parse(gunzipSync(readFileSync(join('releases',id,versions[name]+'.ksfability'))));
+    assert.deepEqual(packet.roots,[id]);
+    const diagram = packet.objects.find(o=>o.id==='competency.ksf.diagram-expression');
+    if(name!=='time-manager') assert.equal(diagram.distribution.entry,false);
+    assert.ok(packet.objects.every(o=>!o.id.startsWith('assistant.') && !o.id.endsWith('-extraction')));
+    if(name==='senior-interaction-designer') {
+      const references = packet.files.filter(f=>/\/(partner|competency)\.md$/.test(f.path))
+        .map(f=>Buffer.from(f.content,'base64').toString().split('---')[1])
+        .filter(s=>s?.includes('competency.ksf.comparison-extraction@0.1.1'));
+      assert.equal(references.length,2);
+    }
+  }
 });

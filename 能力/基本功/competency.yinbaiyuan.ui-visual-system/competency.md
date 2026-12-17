@@ -5,7 +5,7 @@ description: 为泛产品界面、图标插图、功能与信息图和产品展�
 version: 0.2.1
 status: active
 references:
-  - competency.yinbaiyuan.comparison-extraction@0.1.1
+  - competency.ksf.comparison-extraction@0.1.1
 ---
 # 视觉设计
 
