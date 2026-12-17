@@ -27,3 +27,17 @@ test('assistant exact references are checked against the installed product',()=>
 test('current executable references must match bundled method versions',()=>{
  const a='partner.author.coach',m='competency.author.method';const make=version=>({protocol:'ksf-ability-package-v1',objects:[{id:a,relative:'a'},{id:m,relative:'m',version:'0.1.3'}],files:[{path:'a/partner.md',content:Buffer.from('Read `'+m+'@'+version+'` before work.').toString('base64')},{path:'m/competency.md',content:Buffer.from('# Method').toString('base64')}]});assert.throws(()=>checkAbilityReferences(make('0.1.1')),/Stale ability reference/);assert.equal(checkAbilityReferences(make('0.1.3')),2);
 });
+
+import {onlyRetiredOwners} from './snapshot-owners.mjs';
+test('a retired root does not invalidate an unchanged shared release', () => {
+  const root = 'partner.test.root', former = 'assistant.test.former';
+  const packet = (owners, version='0.1.0') => gzipSync(JSON.stringify({
+    protocol: 'ksf-ability-package-v1', roots: [root],
+    objects: [{id:root, version, distribution:{owners}}]
+  }));
+  const before = packet([former,root]);
+  assert.equal(onlyRetiredOwners(before,packet([root]),[root]),true);
+  assert.equal(onlyRetiredOwners(before,packet([root]),[former,root]),false);
+  assert.equal(onlyRetiredOwners(before,packet([root],'0.1.1'),[root]),false);
+  assert.equal(onlyRetiredOwners(before,packet([]),[root]),false);
+});

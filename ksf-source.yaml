@@ -2,10 +2,10 @@ kind: ksf-ability-source
 schema_version: 2
 id: ksf-abilities
 name: KSF 系统能力源
-description: 按需提供软件开发、产品、技术、美术、时间管理与共享图示表达的完整应用级能力。
+description: 按需提供知识萃取、产品、技术、美术、时间管理与共享图示表达的完整应用级能力。
 distribution:
   entries:
-    - assistant.yinbaiyuan.software-development
+    - partner.yinbaiyuan.knowledge-extraction
     - partner.yinbaiyuan.product-partner
     - partner.yinbaiyuan.system-architect
     - partner.yinbaiyuan.senior-interaction-designer

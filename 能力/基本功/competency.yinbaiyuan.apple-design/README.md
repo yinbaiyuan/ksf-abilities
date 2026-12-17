@@ -1,6 +1,6 @@
 # Apple HIG 设计审查与改进
 
-入口：[基本功](competency.md)。所属搭档：[高级交互设计师](../../搭档/partner.yinbaiyuan.senior-interaction-designer/partner.md)。对象：`competency.yinbaiyuan.apple-design@0.2.0`，ksf-abilities 来源。
+入口：[基本功](competency.md)。所属搭档：[高级交互设计师](../../搭档/partner.yinbaiyuan.senior-interaction-designer/partner.md)。对象：`competency.yinbaiyuan.apple-design@0.2.1`，ksf-abilities 来源。
 
 将 dickwu/apple-design-skill 的规范检索、五视角审查、跨平台翻译和设计改进接入 KSF。随附原始 Skill 与 123 篇 HIG 页面、1 篇人工玻璃指南，无需依赖另一台机器的全局安装。主方法用中文，HIG 原件保持上游原文。
 
