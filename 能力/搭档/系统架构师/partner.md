@@ -3,7 +3,7 @@ id: partner.yinbaiyuan.system-architect
 name: 技术搭档
 description: 面向产品定义承接、系统设计、现有软件架构评审和渐进改造，组织架构分析、设计、评审与决策；交付有依据的ER、组件、接口及验证方案，区分业务语义、技术实现与图示表达，不将讨论自动扩成代码改造。
 status: active
-version: 0.2.0
+version: 0.2.1
 references:
   - competency.yinbaiyuan.architecture-analysis@0.2.0
   - competency.yinbaiyuan.architecture-design@0.2.0

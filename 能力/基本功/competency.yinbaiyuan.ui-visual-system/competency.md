@@ -2,10 +2,10 @@
 id: competency.yinbaiyuan.ui-visual-system
 name: 视觉设计
 description: 为泛产品界面、图标插图、功能与信息图和产品展示建立并制作完整视觉语言；包内提供同画面配色选择、明度/彩度/面积控制、材质光照、中文字体、产品主图与真实成品核验，含本地前背景对比工具；根据任务决定表达强度。
-version: 0.2.0
+version: 0.2.1
 status: active
 references:
-  - competency.yinbaiyuan.pk-experience-extraction@0.1.1
+  - competency.ksf.comparison-extraction@0.1.1
 ---
 # 视觉设计
 
