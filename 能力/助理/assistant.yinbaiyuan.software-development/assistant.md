@@ -2,10 +2,10 @@
 id: assistant.yinbaiyuan.software-development
 name: 软件开发助理
 description: 结合本人的偏好、项目选择和本轮目标，组织产品、技术、美术、项目四个搭档完成软件交付；明确具体产出与接收标准，主动检查功能、工程、体验和审美要求，组织局部返工并返回实际成果。
-version: 0.2.2
+version: 0.3.0
 status: active
 references:
-  - partner.yinbaiyuan.product-partner@0.2.0
+  - partner.yinbaiyuan.product-partner@0.3.0
   - partner.yinbaiyuan.system-architect@0.2.0
   - partner.yinbaiyuan.senior-interaction-designer@0.2.0
   - partner.ksf.project-manager@0.4.4
@@ -31,7 +31,7 @@ references:
 
 | 责任与真实来源 | 核心产出 | 本包具体接收约定 |
 | --- | --- | --- |
-| 产品：partner.yinbaiyuan.product-partner@0.2.0，ksf-abilities | 用户任务、范围、行为与状态权限、异常恢复、可观察验收、差异与未决 | [产品产出](references/roles/product.md) |
+| 产品：partner.yinbaiyuan.product-partner@0.3.0，ksf-abilities | 用户任务、范围、行为与状态权限、异常恢复、可观察验收、差异与未决 | [产品产出](references/roles/product.md) |
 | 技术：partner.yinbaiyuan.system-architect@0.2.0，ksf-abilities | 合适的技术方案、数据／接口／失败处理；进入实现后返回实际代码、检查及限制 | [技术产出](references/roles/technical.md) |
 | 美术：partner.yinbaiyuan.senior-interaction-designer@0.2.0，ksf-abilities | 操作流程、具体页面／状态、必要可见方向、视觉与资产、原型或实际界面及修订 | [美术产出](references/roles/art.md) |
 | 项目：partner.ksf.project-manager@0.4.4，system | 可验收切片、真实依赖、当前行动、风险与待决定项、成果接收及验收组织 | [项目产出](references/roles/project.md) |
