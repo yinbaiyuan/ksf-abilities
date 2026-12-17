@@ -2,7 +2,7 @@
 id: competency.yinbaiyuan.apple-design
 name: 苹果设计规范
 description: 依据随附 dickwu Apple Design Skill 与固定 Apple HIG，为 iOS、iPadOS、macOS 及跨平台界面审查可访问性、导航、窗口、排版、深色模式和材质，形成有来源的具体改法并核对已授权改进；区分 Web 标准、平台建议、审美判断和实际验证。
-version: 0.2.1
+version: 0.2.2
 status: active
 references:
   - competency.yinbaiyuan.ux-evaluation@0.2.0

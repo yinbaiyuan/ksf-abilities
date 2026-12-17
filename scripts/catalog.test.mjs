@@ -32,7 +32,7 @@ import YAML from 'yaml';
 import {gunzipSync} from 'node:zlib';
 test('four partner entries share the diagram method and depend on Core for comparison', () => {
   const {distribution:{entries}} = YAML.parse(readFileSync('ksf-source.yaml','utf8'));
-  const versions = {'time-manager':'0.2.0','senior-interaction-designer':'0.2.1','system-architect':'0.2.1','product-partner':'0.3.0'};
+  const versions = {'time-manager':'0.2.0','senior-interaction-designer':'0.2.2','system-architect':'0.2.1','product-partner':'0.3.0'};
   assert.deepEqual([...entries].sort(), Object.keys(versions).map(name=>'partner.yinbaiyuan.'+name).sort());
   for(const id of entries){
     const name = id.split('.').at(-1);
