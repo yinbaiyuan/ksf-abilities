@@ -9,6 +9,7 @@ export function buildAbilitySource({root=process.cwd(),directory=join(root,'dist
  const withdrawals=existsSync(join(root,'withdrawals.json'))?JSON.parse(readFileSync(join(root,'withdrawals.json'))):{};
  rmSync(directory,{recursive:true,force:true});mkdirSync(join(directory,'packages'),{recursive:true});const objects=[],legacyObjects=[],membersByArchive=new Map();let archives=0;
  for(const id of readdirSync(join(root,'releases')).sort()){
+  if(id==='.DS_Store')continue;
   const versions=readdirSync(join(root,'releases',id)).filter(n=>n.endsWith('.ksfability')).map(n=>{
    const bytes=readFileSync(join(root,'releases',id,n)),packet=JSON.parse(gunzipSync(bytes,{maxOutputLength:32*1024*1024})),sha256=digest(bytes),url='packages/'+sha256+'.ksfability';
    const members=packet.protocol==='ksf-ability-package-v2'?packet.groups?.flatMap(g=>g.objects):packet.objects,object=members?.find(o=>o.id===id);
